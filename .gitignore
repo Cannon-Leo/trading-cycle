@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+
+# Secrets: real values live in .env on your computer and in GitHub repo secrets, never in git
+.env

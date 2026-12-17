@@ -1,0 +1,36 @@
+# Crypto alert bot settings. Rules come from the "Crypto alert bot rulebook" doc.
+# This bot only reads public prices and sends alerts. It never places orders.
+
+mode: paper            # paper: track every setup as if taken. Switch only after the journal proves an edge.
+
+account:
+  paper_balance: 1000  # notional balance used to measure the rules
+  live_balance: 7      # your real balance, used to show if a setup is even tradable
+
+pairs:
+  mine: [BTCUSDT, ETHUSDT, SOLUSDT]   # your own list, edit freely
+  auto: true                          # also scan the most liquid USDT pairs
+  auto_count: 20
+
+timeframes:            # setup timeframe -> higher timeframes that must agree
+  1h: [1d]
+  4h: [1d, 1w]
+
+alerts:
+  min_grade: B        # A only, A and B, or C for everything
+  max_per_scan: 3     # best setups per scan; 0 = no cap
+
+risk:
+  risk_pct: 1.0        # rulebook: 1%. Above 2% every alert carries a danger warning.
+  danger_risk_pct: 2.0
+  min_rr: 2.0          # setups below this are skipped
+  # Soft limits: you can pass them, the bot warns you when you do.
+  daily_max_losses: 3
+  daily_max_loss_pct: 3.0
+  max_open_trades: 2
+  time_stop_candles: 12
+  pending_expiry_candles: 3   # a conservative limit entry not filled in this many candles is discarded
+
+telegram:
+  # Set these as environment variables (TELEGRAM_TOKEN, TELEGRAM_CHAT_ID), never in this file.
+  enabled: true
