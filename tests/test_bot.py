@@ -144,3 +144,21 @@ def test_only_best_setups_sent(monkeypatch, tmp_path):
     scores = [int(m.split("(")[1].split("/")[0]) for m in sent if "SETUP FOUND" in m]
     assert scores == [90, 90, 90] or scores == sorted(scores, reverse=True)
     assert len(scores) == 3 and min(scores) >= 50
+
+
+def test_online_once_and_summary(monkeypatch, tmp_path):
+    frames = {"1h": walk(400, 7), "4h": walk(400, 8), "1d": walk(300, 9), "1w": walk(300, 10)}
+    monkeypatch.setattr(B, "klines", lambda s, i, limit=500: frames[i].tail(limit).reset_index(drop=True))
+    monkeypatch.setattr(B, "top_liquid_usdt", lambda n: [])
+    monkeypatch.setattr(B, "min_notional", lambda s: {x: 5.0 for x in s})
+    monkeypatch.setattr(MAIN, "STATE", str(tmp_path / "s.json"))
+    sent = []
+    monkeypatch.setattr(MAIN.N, "send", sent.append)
+    MAIN.run(CFG)
+    MAIN.run(CFG)
+    assert sum("Bot online" in m for m in sent) == 1
+    st = MAIN.load(str(tmp_path / "s.json"), {})
+    today = next(iter(st["days"]))
+    assert st["days"][today]["scans"] == 2
+    text = MAIN.summary(st, today, ["BTCUSDT"], CFG)
+    assert "DAILY SUMMARY" in text and "Scans: 2" in text

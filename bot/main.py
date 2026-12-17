@@ -64,9 +64,30 @@ def warnings_for(cfg, state, today):
     return w
 
 
+def day(state, today):
+    return state["days"].setdefault(today, {"losses": 0, "pnl_pct": 0.0})
+
+
+def summary(state, today, pairs, cfg):
+    d = day(state, today)
+    open_t = [t for t in state["trades"].values() if t["status"] in ("active", "pending")]
+    closed = [t for t in state["trades"].values() if t["status"] == "closed"
+              and datetime.fromtimestamp(t["last_ct"] / 1000, WAT).strftime("%Y-%m-%d") == today]
+    lines = [f"📊 DAILY SUMMARY · {today}",
+             f"Scans: {d.get('scans', 0)} · pairs: {len(pairs)} · timeframes: {', '.join(cfg['timeframes'])}",
+             f"Setups sent: {d.get('setups', 0)}",
+             f"Open trades: {len(open_t)}" + "".join(f"\n  {t['symbol']} {t['tf']} {t['side']} ({t['setup']})" for t in open_t),
+             f"Closed today: {len(closed)} · result {sum(t['result_r'] for t in closed):+.2f}R · losses {d['losses']}"]
+    return "\n".join(lines)
+
+
 def run(cfg):
     state = load(STATE, {"trades": {}, "days": {}})
-    today = datetime.now(WAT).strftime("%Y-%m-%d")
+    now = datetime.now(WAT)
+    today = now.strftime("%Y-%m-%d")
+    if not state.get("online_sent"):
+        N.send("✅ Bot online. Scanning every 15 minutes. You will get a daily summary around 9pm.")
+        state["online_sent"] = True
     pairs = list(dict.fromkeys(cfg["pairs"]["mine"] + (B.top_liquid_usdt(cfg["pairs"]["auto_count"]) if cfg["pairs"]["auto"] else [])))
     mins = B.min_notional(pairs)
     found = []
@@ -90,7 +111,7 @@ def run(cfg):
                     t["last_ct"] = int(k["ct"])
                     if t["status"] in ("closed", "discarded"):
                         if t["status"] == "closed":
-                            d = state["days"].setdefault(today, {"losses": 0, "pnl_pct": 0.0})
+                            d = day(state, today)
                             d["pnl_pct"] += t["result_r"] * t["risk_pct"]
                             d["losses"] += t["result_r"] < 0
                         journal(t)
@@ -109,6 +130,11 @@ def run(cfg):
         s.update(last_ct=s["created"], risk_pct=cfg["risk"]["risk_pct"], warnings=w)
         state["trades"][s["id"]] = s
         N.send(N.fmt_setup(s, w))
+        day(state, today)["setups"] = day(state, today).get("setups", 0) + 1
+    day(state, today)["scans"] = day(state, today).get("scans", 0) + 1
+    if now.hour >= 21 and state.get("last_summary") != today:
+        N.send(summary(state, today, pairs, cfg))
+        state["last_summary"] = today
     # keep state small: drop finished trades older than 14 days
     cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).timestamp() * 1000
     state["trades"] = {k: t for k, t in state["trades"].items()
