@@ -1,10 +1,108 @@
 {
- "trades": {},
+ "trades": {
+  "NOTUSDT-1h-1797533999999-Pinbar-short": {
+   "id": "NOTUSDT-1h-1797533999999-Pinbar-short",
+   "symbol": "NOTUSDT",
+   "tf": "1h",
+   "setup": "Pin bar",
+   "side": "short",
+   "entry": 0.000324,
+   "stop": 0.0003412285714285714,
+   "target": 0.00023271999999999995,
+   "rr": 5.3,
+   "entry_type": "Enter at candle close",
+   "status": "active",
+   "level": 0.000328,
+   "level_kind": "sr",
+   "strength": 0.17,
+   "trend": "range",
+   "htf": [
+    "1d down"
+   ],
+   "score": 80,
+   "grade": "A",
+   "atr": 3.614285714285714e-05,
+   "created": 1797533999999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 188.06,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 5.32,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 1.32,
+    "leverage": 1,
+    "tradable": false,
+    "min_notional": 5.0,
+    "stop_dist_pct": 5.32,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797533999999,
+   "risk_pct": 1.0,
+   "warnings": []
+  },
+  "NOTUSDT-1h-1797533999999-Insidebarfalsebreakout-short": {
+   "id": "NOTUSDT-1h-1797533999999-Insidebarfalsebreakout-short",
+   "symbol": "NOTUSDT",
+   "tf": "1h",
+   "setup": "Inside bar false breakout",
+   "side": "short",
+   "entry": 0.000324,
+   "stop": 0.0003412285714285714,
+   "target": 0.00023271999999999995,
+   "rr": 5.3,
+   "entry_type": "Enter at candle close",
+   "status": "active",
+   "level": 0.000328,
+   "level_kind": "sr",
+   "strength": 0.17,
+   "trend": "range",
+   "htf": [
+    "1d down"
+   ],
+   "score": 80,
+   "grade": "A",
+   "atr": 3.614285714285714e-05,
+   "created": 1797533999999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 188.06,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 5.32,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 1.32,
+    "leverage": 1,
+    "tradable": false,
+    "min_notional": 5.0,
+    "stop_dist_pct": 5.32,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797533999999,
+   "risk_pct": 1.0,
+   "warnings": []
+  }
+ },
  "days": {
   "2026-12-17": {
    "losses": 0,
    "pnl_pct": 0.0,
-   "scans": 1
+   "scans": 2,
+   "setups": 2
   }
  },
  "online_sent": true
