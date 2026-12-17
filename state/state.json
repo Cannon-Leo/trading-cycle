@@ -1,4 +1,11 @@
 {
  "trades": {},
- "days": {}
+ "days": {
+  "2026-12-17": {
+   "losses": 0,
+   "pnl_pct": 0.0,
+   "scans": 1
+  }
+ },
+ "online_sent": true
 }
