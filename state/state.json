@@ -120,7 +120,7 @@
    "grade": "B",
    "atr": 3.277857142857143,
    "created": 1797580799999,
-   "candles": 0,
+   "candles": 1,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -141,10 +141,61 @@
     "stop_dist_pct": 1.32,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797580799999,
+   "last_ct": 1797595199999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 2 open trades (limit 2)."
+   ],
+   "initial_stop": 88.92442857142856
+  },
+  "ENAUSDT-1h-1797605999999-Pinbar-short": {
+   "id": "ENAUSDT-1h-1797605999999-Pinbar-short",
+   "symbol": "ENAUSDT",
+   "tf": "1h",
+   "setup": "Pin bar",
+   "side": "short",
+   "entry": 0.11510000000000001,
+   "stop": 0.11745714285714286,
+   "target": 0.1079,
+   "rr": 3.05,
+   "entry_type": "Limit at 50% of the pin bar",
+   "status": "pending",
+   "level": 0.1155,
+   "level_kind": "sr",
+   "strength": 0.27,
+   "trend": "down",
+   "htf": [
+    "1d range"
+   ],
+   "score": 65,
+   "grade": "B",
+   "atr": 0.0017857142857142852,
+   "created": 1797605999999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 488.3,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 2.05,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 3.42,
+    "leverage": 1,
+    "tradable": false,
+    "min_notional": 5.0,
+    "stop_dist_pct": 2.05,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797605999999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 3 open trades (limit 2)."
    ]
   }
  },
@@ -158,8 +209,8 @@
   "2026-12-18": {
    "losses": 0,
    "pnl_pct": 0.0,
-   "setups": 1,
-   "scans": 1
+   "setups": 2,
+   "scans": 2
   }
  },
  "online_sent": true
