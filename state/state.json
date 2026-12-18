@@ -107,7 +107,7 @@
    "target": 92.8,
    "rr": 2.27,
    "entry_type": "Limit at 50% of the pin bar",
-   "status": "pending",
+   "status": "closed",
    "level": 89.1242857142857,
    "level_kind": "ma21",
    "strength": 0.81,
@@ -120,7 +120,7 @@
    "grade": "B",
    "atr": 3.277857142857143,
    "created": 1797580799999,
-   "candles": 1,
+   "candles": 2,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -141,12 +141,14 @@
     "stop_dist_pct": 1.32,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797595199999,
+   "last_ct": 1797609599999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 2 open trades (limit 2)."
    ],
-   "initial_stop": 88.92442857142856
+   "initial_stop": 88.92442857142856,
+   "exit_reason": "stop",
+   "result_r": -1
   },
   "ENAUSDT-1h-1797605999999-Pinbar-short": {
    "id": "ENAUSDT-1h-1797605999999-Pinbar-short",
@@ -159,7 +161,7 @@
    "target": 0.1079,
    "rr": 3.05,
    "entry_type": "Limit at 50% of the pin bar",
-   "status": "pending",
+   "status": "closed",
    "level": 0.1155,
    "level_kind": "sr",
    "strength": 0.27,
@@ -171,7 +173,7 @@
    "grade": "B",
    "atr": 0.0017857142857142852,
    "created": 1797605999999,
-   "candles": 0,
+   "candles": 3,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -192,10 +194,63 @@
     "stop_dist_pct": 2.05,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797605999999,
+   "last_ct": 1797623999999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 3 open trades (limit 2)."
+   ],
+   "initial_stop": 0.11745714285714286,
+   "exit_reason": "stop",
+   "result_r": -1
+  },
+  "UUSDT-1h-1797634799999-Pinbar-short": {
+   "id": "UUSDT-1h-1797634799999-Pinbar-short",
+   "symbol": "UUSDT",
+   "tf": "1h",
+   "setup": "Pin bar",
+   "side": "short",
+   "entry": 1.00073,
+   "stop": 1.0007847142857142,
+   "target": 1.0006,
+   "rr": 2.38,
+   "entry_type": "Limit at 50% of the pin bar",
+   "status": "pending",
+   "level": 1.0007000000000001,
+   "level_kind": "sr",
+   "strength": 0.0,
+   "trend": "down",
+   "htf": [
+    "1d range"
+   ],
+   "score": 78,
+   "grade": "A",
+   "atr": 0.00017357142857137614,
+   "created": 1797634799999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 182901.04,
+    "leverage": 182.9,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.01,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 1280.31,
+    "leverage": 182.9,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.01,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797634799999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 2 open trades (limit 2)."
    ]
   }
  },
@@ -211,6 +266,12 @@
    "pnl_pct": 0.0,
    "setups": 2,
    "scans": 2
+  },
+  "2026-12-19": {
+   "losses": 2,
+   "pnl_pct": -2.0,
+   "setups": 1,
+   "scans": 1
   }
  },
  "online_sent": true
