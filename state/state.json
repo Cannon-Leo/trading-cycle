@@ -95,6 +95,57 @@
    "last_ct": 1797533999999,
    "risk_pct": 1.0,
    "warnings": []
+  },
+  "SNDKBUSDT-4h-1797580799999-Pinbar-long": {
+   "id": "SNDKBUSDT-4h-1797580799999-Pinbar-long",
+   "symbol": "SNDKBUSDT",
+   "tf": "4h",
+   "setup": "Pin bar",
+   "side": "long",
+   "entry": 90.11,
+   "stop": 88.92442857142856,
+   "target": 92.8,
+   "rr": 2.27,
+   "entry_type": "Limit at 50% of the pin bar",
+   "status": "pending",
+   "level": 89.1242857142857,
+   "level_kind": "ma21",
+   "strength": 0.81,
+   "trend": "range",
+   "htf": [
+    "1d range",
+    "1w range"
+   ],
+   "score": 60,
+   "grade": "B",
+   "atr": 3.277857142857143,
+   "created": 1797580799999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 760.06,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 1.32,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 5.32,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 1.32,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797580799999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 2 open trades (limit 2)."
+   ]
   }
  },
  "days": {
@@ -103,6 +154,12 @@
    "pnl_pct": 0.0,
    "scans": 2,
    "setups": 2
+  },
+  "2026-12-18": {
+   "losses": 0,
+   "pnl_pct": 0.0,
+   "setups": 1,
+   "scans": 1
   }
  },
  "online_sent": true
