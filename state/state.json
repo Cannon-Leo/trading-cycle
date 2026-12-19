@@ -214,7 +214,7 @@
    "target": 1.0006,
    "rr": 2.38,
    "entry_type": "Limit at 50% of the pin bar",
-   "status": "pending",
+   "status": "closed",
    "level": 1.0007000000000001,
    "level_kind": "sr",
    "strength": 0.0,
@@ -226,7 +226,7 @@
    "grade": "A",
    "atr": 0.00017357142857137614,
    "created": 1797634799999,
-   "candles": 0,
+   "candles": 1,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -247,9 +247,64 @@
     "stop_dist_pct": 0.01,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797634799999,
+   "last_ct": 1797638399999,
    "risk_pct": 1.0,
    "warnings": [
+    "You already have 2 open trades (limit 2)."
+   ],
+   "initial_stop": 1.0007847142857142,
+   "exit_reason": "stop",
+   "result_r": -1
+  },
+  "EDENUSDT-1h-1797645599999-Pinbar-long": {
+   "id": "EDENUSDT-1h-1797645599999-Pinbar-long",
+   "symbol": "EDENUSDT",
+   "tf": "1h",
+   "setup": "Pin bar",
+   "side": "long",
+   "entry": 0.074955,
+   "stop": 0.072589,
+   "target": 0.08008,
+   "rr": 2.17,
+   "entry_type": "Limit at 50% of the pin bar",
+   "status": "pending",
+   "level": 0.0744347619047619,
+   "level_kind": "ma21",
+   "strength": 0.82,
+   "trend": "up",
+   "htf": [
+    "1d range"
+   ],
+   "score": 65,
+   "grade": "B",
+   "atr": 0.0060550000000000005,
+   "created": 1797645599999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 316.8,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 3.16,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 2.22,
+    "leverage": 1,
+    "tradable": false,
+    "min_notional": 5.0,
+    "stop_dist_pct": 3.16,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797645599999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "Daily limit passed: 3 losses today. Rulebook says stop for today.",
+    "Daily loss limit passed: -3.0% today. Rulebook says stop for today.",
     "You already have 2 open trades (limit 2)."
    ]
   }
@@ -268,10 +323,10 @@
    "scans": 2
   },
   "2026-12-19": {
-   "losses": 2,
-   "pnl_pct": -2.0,
-   "setups": 1,
-   "scans": 1
+   "losses": 3,
+   "pnl_pct": -3.0,
+   "setups": 2,
+   "scans": 2
   }
  },
  "online_sent": true
