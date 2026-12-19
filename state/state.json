@@ -267,7 +267,7 @@
    "target": 0.08008,
    "rr": 2.17,
    "entry_type": "Limit at 50% of the pin bar",
-   "status": "pending",
+   "status": "closed",
    "level": 0.0744347619047619,
    "level_kind": "ma21",
    "strength": 0.82,
@@ -279,7 +279,7 @@
    "grade": "B",
    "atr": 0.0060550000000000005,
    "created": 1797645599999,
-   "candles": 0,
+   "candles": 1,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -300,12 +300,171 @@
     "stop_dist_pct": 3.16,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797645599999,
+   "last_ct": 1797652799999,
    "risk_pct": 1.0,
    "warnings": [
     "Daily limit passed: 3 losses today. Rulebook says stop for today.",
     "Daily loss limit passed: -3.0% today. Rulebook says stop for today.",
     "You already have 2 open trades (limit 2)."
+   ],
+   "initial_stop": 0.072589,
+   "exit_reason": "stop",
+   "result_r": -1
+  },
+  "NEARUSDT-1h-1797667199999-Pinbar-short": {
+   "id": "NEARUSDT-1h-1797667199999-Pinbar-short",
+   "symbol": "NEARUSDT",
+   "tf": "1h",
+   "setup": "Pin bar",
+   "side": "short",
+   "entry": 2.44,
+   "stop": 2.460442857142857,
+   "target": 2.392,
+   "rr": 2.35,
+   "entry_type": "Enter at candle close",
+   "status": "active",
+   "level": 2.465,
+   "level_kind": "sr",
+   "strength": 0.3,
+   "trend": "range",
+   "htf": [
+    "1d down"
+   ],
+   "score": 72,
+   "grade": "A",
+   "atr": 0.032214285714285654,
+   "created": 1797667199999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 1193.57,
+    "leverage": 1.2,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.84,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 8.35,
+    "leverage": 1.2,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.84,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797667199999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "Daily limit passed: 4 losses today. Rulebook says stop for today.",
+    "Daily loss limit passed: -4.0% today. Rulebook says stop for today.",
+    "You already have 2 open trades (limit 2)."
+   ]
+  },
+  "UNIUSDT-1h-1797667199999-Pinbar-short": {
+   "id": "UNIUSDT-1h-1797667199999-Pinbar-short",
+   "symbol": "UNIUSDT",
+   "tf": "1h",
+   "setup": "Pin bar",
+   "side": "short",
+   "entry": 4.435,
+   "stop": 4.514271428571429,
+   "target": 4.175,
+   "rr": 3.28,
+   "entry_type": "Enter at candle close",
+   "status": "active",
+   "level": 4.45,
+   "level_kind": "sr",
+   "strength": 0.08,
+   "trend": "range",
+   "htf": [
+    "1d range"
+   ],
+   "score": 66,
+   "grade": "B",
+   "atr": 0.07135714285714283,
+   "created": 1797667199999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 559.47,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 1.79,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 3.92,
+    "leverage": 1,
+    "tradable": false,
+    "min_notional": 5.0,
+    "stop_dist_pct": 1.79,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797667199999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "Daily limit passed: 4 losses today. Rulebook says stop for today.",
+    "Daily loss limit passed: -4.0% today. Rulebook says stop for today.",
+    "You already have 3 open trades (limit 2)."
+   ]
+  },
+  "UNIUSDT-1h-1797667199999-Insidebarfalsebreakout-short": {
+   "id": "UNIUSDT-1h-1797667199999-Insidebarfalsebreakout-short",
+   "symbol": "UNIUSDT",
+   "tf": "1h",
+   "setup": "Inside bar false breakout",
+   "side": "short",
+   "entry": 4.435,
+   "stop": 4.514271428571429,
+   "target": 4.175,
+   "rr": 3.28,
+   "entry_type": "Enter at candle close",
+   "status": "active",
+   "level": 4.45,
+   "level_kind": "sr",
+   "strength": 0.08,
+   "trend": "range",
+   "htf": [
+    "1d range"
+   ],
+   "score": 66,
+   "grade": "B",
+   "atr": 0.07135714285714283,
+   "created": 1797667199999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 559.47,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 1.79,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 3.92,
+    "leverage": 1,
+    "tradable": false,
+    "min_notional": 5.0,
+    "stop_dist_pct": 1.79,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797667199999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "Daily limit passed: 4 losses today. Rulebook says stop for today.",
+    "Daily loss limit passed: -4.0% today. Rulebook says stop for today.",
+    "You already have 4 open trades (limit 2)."
    ]
   }
  },
@@ -323,10 +482,10 @@
    "scans": 2
   },
   "2026-12-19": {
-   "losses": 3,
-   "pnl_pct": -3.0,
-   "setups": 2,
-   "scans": 2
+   "losses": 4,
+   "pnl_pct": -4.0,
+   "setups": 5,
+   "scans": 3
   }
  },
  "online_sent": true
