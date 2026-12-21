@@ -318,11 +318,11 @@
    "setup": "Pin bar",
    "side": "short",
    "entry": 2.44,
-   "stop": 2.460442857142857,
+   "stop": 2.44,
    "target": 2.392,
    "rr": 2.35,
    "entry_type": "Enter at candle close",
-   "status": "active",
+   "status": "closed",
    "level": 2.465,
    "level_kind": "sr",
    "strength": 0.3,
@@ -334,7 +334,7 @@
    "grade": "A",
    "atr": 0.032214285714285654,
    "created": 1797667199999,
-   "candles": 0,
+   "candles": 6,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -355,13 +355,19 @@
     "stop_dist_pct": 0.84,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797667199999,
+   "last_ct": 1797688799999,
    "risk_pct": 1.0,
    "warnings": [
     "Daily limit passed: 4 losses today. Rulebook says stop for today.",
     "Daily loss limit passed: -4.0% today. Rulebook says stop for today.",
     "You already have 2 open trades (limit 2)."
-   ]
+   ],
+   "initial_stop": 2.460442857142857,
+   "tp1": true,
+   "banked_r": 0.3,
+   "be": true,
+   "exit_reason": "target",
+   "result_r": 1.94
   },
   "UNIUSDT-1h-1797667199999-Pinbar-short": {
    "id": "UNIUSDT-1h-1797667199999-Pinbar-short",
@@ -466,6 +472,107 @@
     "Daily loss limit passed: -4.0% today. Rulebook says stop for today.",
     "You already have 4 open trades (limit 2)."
    ]
+  },
+  "DOGEUSDT-1h-1797879599999-Pinbar-short": {
+   "id": "DOGEUSDT-1h-1797879599999-Pinbar-short",
+   "symbol": "DOGEUSDT",
+   "tf": "1h",
+   "setup": "Pin bar",
+   "side": "short",
+   "entry": 0.04784,
+   "stop": 0.04805714285714286,
+   "target": 0.04721,
+   "rr": 2.9,
+   "entry_type": "Limit at 50% of the pin bar",
+   "status": "pending",
+   "level": 0.048033846153846156,
+   "level_kind": "sr",
+   "strength": 0.04,
+   "trend": "down",
+   "htf": [
+    "1d range"
+   ],
+   "score": 81,
+   "grade": "A",
+   "atr": 0.0003857142857142864,
+   "created": 1797879599999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 2203.16,
+    "leverage": 2.2,
+    "tradable": true,
+    "min_notional": 1.0,
+    "stop_dist_pct": 0.45,
+    "max_stop_pct_for_min": 1000.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 15.42,
+    "leverage": 2.2,
+    "tradable": true,
+    "min_notional": 1.0,
+    "stop_dist_pct": 0.45,
+    "max_stop_pct_for_min": 7.0
+   },
+   "last_ct": 1797879599999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 4 open trades (limit 2)."
+   ]
+  },
+  "BNBUSDT-4h-1797868799999-Pinbar-long": {
+   "id": "BNBUSDT-4h-1797868799999-Pinbar-long",
+   "symbol": "BNBUSDT",
+   "tf": "4h",
+   "setup": "Pin bar",
+   "side": "long",
+   "entry": 439.15,
+   "stop": 435.131,
+   "target": 447.795,
+   "rr": 2.15,
+   "entry_type": "Limit at 50% of the pin bar",
+   "status": "pending",
+   "level": 439.95,
+   "level_kind": "sr",
+   "strength": 0.75,
+   "trend": "range",
+   "htf": [
+    "1d range",
+    "1w range"
+   ],
+   "score": 61,
+   "grade": "B",
+   "atr": 6.345000000000003,
+   "created": 1797868799999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 1092.68,
+    "leverage": 1.1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.92,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 7.65,
+    "leverage": 1.1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.92,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797868799999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 5 open trades (limit 2)."
+   ]
   }
  },
  "days": {
@@ -486,6 +593,12 @@
    "pnl_pct": -4.0,
    "setups": 5,
    "scans": 3
+  },
+  "2026-12-21": {
+   "losses": 0,
+   "pnl_pct": 1.94,
+   "setups": 2,
+   "scans": 1
   }
  },
  "online_sent": true
