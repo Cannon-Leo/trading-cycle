@@ -594,7 +594,7 @@
    "target": 600.42,
    "rr": 2.36,
    "entry_type": "Limit at 50% of the pin bar",
-   "status": "pending",
+   "status": "closed",
    "level": 612.77,
    "level_kind": "sr",
    "strength": 0.06,
@@ -606,7 +606,7 @@
    "grade": "A",
    "atr": 8.014285714285709,
    "created": 1797901199999,
-   "candles": 0,
+   "candles": 2,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -627,11 +627,14 @@
     "stop_dist_pct": 0.77,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797901199999,
+   "last_ct": 1797908399999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 4 open trades (limit 2)."
-   ]
+   ],
+   "initial_stop": 616.2028571428572,
+   "exit_reason": "stop",
+   "result_r": -1
   }
  },
  "days": {
@@ -660,10 +663,10 @@
    "scans": 1
   },
   "2026-12-22": {
-   "losses": 1,
-   "pnl_pct": 1.33,
+   "losses": 2,
+   "pnl_pct": 0.33000000000000007,
    "setups": 1,
-   "scans": 1
+   "scans": 2
   }
  },
  "online_sent": true
