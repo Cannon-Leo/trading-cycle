@@ -635,6 +635,158 @@
    "initial_stop": 616.2028571428572,
    "exit_reason": "stop",
    "result_r": -1
+  },
+  "WLDUSDT-1h-1797973199999-Inverseheadandshoulders-long": {
+   "id": "WLDUSDT-1h-1797973199999-Inverseheadandshoulders-long",
+   "symbol": "WLDUSDT",
+   "tf": "1h",
+   "setup": "Inverse head and shoulders",
+   "side": "long",
+   "entry": 0.2433,
+   "stop": 0.23312285714285713,
+   "target": 0.2734,
+   "rr": 2.96,
+   "entry_type": "Enter at candle close",
+   "status": "active",
+   "level": 0.2418,
+   "level_kind": "neckline",
+   "strength": 0.99,
+   "trend": "up",
+   "htf": [
+    "1d range"
+   ],
+   "score": 77,
+   "grade": "A",
+   "atr": 0.007885714285714284,
+   "created": 1797973199999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 239.07,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 4.18,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 1.67,
+    "leverage": 1,
+    "tradable": false,
+    "min_notional": 5.0,
+    "stop_dist_pct": 4.18,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797973199999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 4 open trades (limit 2)."
+   ]
+  },
+  "BNBUSDT-4h-1797969599999-Pinbar-long": {
+   "id": "BNBUSDT-4h-1797969599999-Pinbar-long",
+   "symbol": "BNBUSDT",
+   "tf": "4h",
+   "setup": "Pin bar",
+   "side": "long",
+   "entry": 442.8,
+   "stop": 437.6,
+   "target": 457.515,
+   "rr": 2.83,
+   "entry_type": "Limit at 50% of the pin bar",
+   "status": "pending",
+   "level": 439.95,
+   "level_kind": "sr",
+   "strength": 0.8,
+   "trend": "range",
+   "htf": [
+    "1d range",
+    "1w range"
+   ],
+   "score": 67,
+   "grade": "B",
+   "atr": 7.5,
+   "created": 1797969599999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 851.54,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 1.17,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 5.96,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 1.17,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797969599999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 5 open trades (limit 2)."
+   ]
+  },
+  "HOMEUSDT-4h-1797969599999-Pinbar-short": {
+   "id": "HOMEUSDT-4h-1797969599999-Pinbar-short",
+   "symbol": "HOMEUSDT",
+   "tf": "4h",
+   "setup": "Pin bar",
+   "side": "short",
+   "entry": 0.007195,
+   "stop": 0.008098285714285714,
+   "target": 0.005382,
+   "rr": 2.01,
+   "entry_type": "Limit at 50% of the pin bar",
+   "status": "pending",
+   "level": 0.0082,
+   "level_kind": "sr",
+   "strength": 0.26,
+   "trend": "range",
+   "htf": [
+    "1d down",
+    "1w down"
+   ],
+   "score": 63,
+   "grade": "B",
+   "atr": 0.0010914285714285715,
+   "created": 1797969599999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 79.65,
+    "leverage": 1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 12.55,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 0.56,
+    "leverage": 1,
+    "tradable": false,
+    "min_notional": 5.0,
+    "stop_dist_pct": 12.55,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797969599999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 6 open trades (limit 2)."
+   ]
   }
  },
  "days": {
@@ -665,9 +817,10 @@
   "2026-12-22": {
    "losses": 2,
    "pnl_pct": 0.33000000000000007,
-   "setups": 1,
-   "scans": 3
+   "setups": 4,
+   "scans": 4
   }
  },
- "online_sent": true
+ "online_sent": true,
+ "last_summary": "2026-12-22"
 }
