@@ -480,11 +480,11 @@
    "setup": "Pin bar",
    "side": "short",
    "entry": 0.04784,
-   "stop": 0.04805714285714286,
+   "stop": 0.04784,
    "target": 0.04721,
    "rr": 2.9,
    "entry_type": "Limit at 50% of the pin bar",
-   "status": "pending",
+   "status": "closed",
    "level": 0.048033846153846156,
    "level_kind": "sr",
    "strength": 0.04,
@@ -496,7 +496,7 @@
    "grade": "A",
    "atr": 0.0003857142857142864,
    "created": 1797879599999,
-   "candles": 0,
+   "candles": 1,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -517,11 +517,17 @@
     "stop_dist_pct": 0.45,
     "max_stop_pct_for_min": 7.0
    },
-   "last_ct": 1797879599999,
+   "last_ct": 1797886799999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 4 open trades (limit 2)."
-   ]
+   ],
+   "initial_stop": 0.04805714285714286,
+   "tp1": true,
+   "banked_r": 0.3,
+   "be": true,
+   "exit_reason": "target",
+   "result_r": 2.33
   },
   "BNBUSDT-4h-1797868799999-Pinbar-long": {
    "id": "BNBUSDT-4h-1797868799999-Pinbar-long",
@@ -534,7 +540,7 @@
    "target": 447.795,
    "rr": 2.15,
    "entry_type": "Limit at 50% of the pin bar",
-   "status": "pending",
+   "status": "closed",
    "level": 439.95,
    "level_kind": "sr",
    "strength": 0.75,
@@ -547,7 +553,7 @@
    "grade": "B",
    "atr": 6.345000000000003,
    "created": 1797868799999,
-   "candles": 0,
+   "candles": 1,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -568,10 +574,63 @@
     "stop_dist_pct": 0.92,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797868799999,
+   "last_ct": 1797897599999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 5 open trades (limit 2)."
+   ],
+   "initial_stop": 435.131,
+   "exit_reason": "stop",
+   "result_r": -1
+  },
+  "ZECUSDT-1h-1797901199999-Pinbar-short": {
+   "id": "ZECUSDT-1h-1797901199999-Pinbar-short",
+   "symbol": "ZECUSDT",
+   "tf": "1h",
+   "setup": "Pin bar",
+   "side": "short",
+   "entry": 611.5,
+   "stop": 616.2028571428572,
+   "target": 600.42,
+   "rr": 2.36,
+   "entry_type": "Limit at 50% of the pin bar",
+   "status": "pending",
+   "level": 612.77,
+   "level_kind": "sr",
+   "strength": 0.06,
+   "trend": "down",
+   "htf": [
+    "1d range"
+   ],
+   "score": 71,
+   "grade": "A",
+   "atr": 8.014285714285709,
+   "created": 1797901199999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 1300.27,
+    "leverage": 1.3,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.77,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 9.1,
+    "leverage": 1.3,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.77,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1797901199999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 4 open trades (limit 2)."
    ]
   }
  },
@@ -598,6 +657,12 @@
    "losses": 0,
    "pnl_pct": 1.94,
    "setups": 2,
+   "scans": 1
+  },
+  "2026-12-22": {
+   "losses": 1,
+   "pnl_pct": 1.33,
+   "setups": 1,
    "scans": 1
   }
  },
