@@ -643,7 +643,7 @@
    "setup": "Inverse head and shoulders",
    "side": "long",
    "entry": 0.2433,
-   "stop": 0.23312285714285713,
+   "stop": 0.2433,
    "target": 0.2734,
    "rr": 2.96,
    "entry_type": "Enter at candle close",
@@ -659,7 +659,7 @@
    "grade": "A",
    "atr": 0.007885714285714284,
    "created": 1797973199999,
-   "candles": 0,
+   "candles": 4,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -680,11 +680,15 @@
     "stop_dist_pct": 4.18,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797973199999,
+   "last_ct": 1797987599999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 4 open trades (limit 2)."
-   ]
+   ],
+   "initial_stop": 0.23312285714285713,
+   "tp1": true,
+   "banked_r": 0.3,
+   "be": true
   },
   "BNBUSDT-4h-1797969599999-Pinbar-long": {
    "id": "BNBUSDT-4h-1797969599999-Pinbar-long",
@@ -697,7 +701,7 @@
    "target": 457.515,
    "rr": 2.83,
    "entry_type": "Limit at 50% of the pin bar",
-   "status": "pending",
+   "status": "discarded",
    "level": 439.95,
    "level_kind": "sr",
    "strength": 0.8,
@@ -710,7 +714,7 @@
    "grade": "B",
    "atr": 7.5,
    "created": 1797969599999,
-   "candles": 0,
+   "candles": 1,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -731,11 +735,12 @@
     "stop_dist_pct": 1.17,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797969599999,
+   "last_ct": 1797983999999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 5 open trades (limit 2)."
-   ]
+   ],
+   "initial_stop": 437.6
   },
   "HOMEUSDT-4h-1797969599999-Pinbar-short": {
    "id": "HOMEUSDT-4h-1797969599999-Pinbar-short",
@@ -748,7 +753,7 @@
    "target": 0.005382,
    "rr": 2.01,
    "entry_type": "Limit at 50% of the pin bar",
-   "status": "pending",
+   "status": "closed",
    "level": 0.0082,
    "level_kind": "sr",
    "strength": 0.26,
@@ -761,7 +766,7 @@
    "grade": "B",
    "atr": 0.0010914285714285715,
    "created": 1797969599999,
-   "candles": 0,
+   "candles": 1,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -782,11 +787,14 @@
     "stop_dist_pct": 12.55,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797969599999,
+   "last_ct": 1797983999999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 6 open trades (limit 2)."
-   ]
+   ],
+   "initial_stop": 0.008098285714285714,
+   "exit_reason": "stop",
+   "result_r": -1
   }
  },
  "days": {
@@ -819,6 +827,11 @@
    "pnl_pct": 0.33000000000000007,
    "setups": 4,
    "scans": 4
+  },
+  "2026-12-23": {
+   "losses": 1,
+   "pnl_pct": -1.0,
+   "scans": 1
   }
  },
  "online_sent": true,
