@@ -9,3 +9,4 @@ opened,closed,pair,tf,setup,side,entry,stop,target,rr,risk_pct,result_r,exit_rea
 2026-12-22T01:59+01:00,2026-12-22T09:32+01:00,ZECUSDT,1h,Pin bar,short,611.5,616.2028571428572,600.42,2.36,1.0,-1,stop
 2026-12-22T20:59+01:00,2026-12-23T02:41+01:00,BNBUSDT,4h,Pin bar,long,442.8,437.6,457.515,2.83,1.0,,discarded
 2026-12-22T20:59+01:00,2026-12-23T02:41+01:00,HOMEUSDT,4h,Pin bar,short,0.007195,0.008098285714285714,0.005382,2.01,1.0,-1,stop
+2026-12-22T21:59+01:00,2026-12-23T08:53+01:00,WLDUSDT,1h,Inverse head and shoulders,long,0.2433,0.23312285714285713,0.2734,2.96,1.0,0.3,break even stop

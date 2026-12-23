@@ -647,7 +647,7 @@
    "target": 0.2734,
    "rr": 2.96,
    "entry_type": "Enter at candle close",
-   "status": "active",
+   "status": "closed",
    "level": 0.2418,
    "level_kind": "neckline",
    "strength": 0.99,
@@ -659,7 +659,7 @@
    "grade": "A",
    "atr": 0.007885714285714284,
    "created": 1797973199999,
-   "candles": 4,
+   "candles": 6,
    "paper": {
     "balance": 1000,
     "risk_amt": 10.0,
@@ -680,7 +680,7 @@
     "stop_dist_pct": 4.18,
     "max_stop_pct_for_min": 1.4
    },
-   "last_ct": 1797987599999,
+   "last_ct": 1797994799999,
    "risk_pct": 1.0,
    "warnings": [
     "You already have 4 open trades (limit 2)."
@@ -688,7 +688,9 @@
    "initial_stop": 0.23312285714285713,
    "tp1": true,
    "banked_r": 0.3,
-   "be": true
+   "be": true,
+   "exit_reason": "break even stop",
+   "result_r": 0.3
   },
   "BNBUSDT-4h-1797969599999-Pinbar-long": {
    "id": "BNBUSDT-4h-1797969599999-Pinbar-long",
@@ -795,6 +797,56 @@
    "initial_stop": 0.008098285714285714,
    "exit_reason": "stop",
    "result_r": -1
+  },
+  "BTCUSDT-1h-1798009199999-Bullishengulfing-long": {
+   "id": "BTCUSDT-1h-1798009199999-Bullishengulfing-long",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "setup": "Bullish engulfing",
+   "side": "long",
+   "entry": 47277.22,
+   "stop": 46827.11585714286,
+   "target": 48205.97666666666,
+   "rr": 2.06,
+   "entry_type": "Enter at candle close",
+   "status": "active",
+   "level": 47366.746875,
+   "level_kind": "sr",
+   "strength": 0.87,
+   "trend": "up",
+   "htf": [
+    "1d range"
+   ],
+   "score": 73,
+   "grade": "A",
+   "atr": 743.0207142857138,
+   "created": 1798009199999,
+   "candles": 0,
+   "paper": {
+    "balance": 1000,
+    "risk_amt": 10.0,
+    "size": 1050.36,
+    "leverage": 1.1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.95,
+    "max_stop_pct_for_min": 200.0
+   },
+   "live": {
+    "balance": 7,
+    "risk_amt": 0.07,
+    "size": 7.35,
+    "leverage": 1.1,
+    "tradable": true,
+    "min_notional": 5.0,
+    "stop_dist_pct": 0.95,
+    "max_stop_pct_for_min": 1.4
+   },
+   "last_ct": 1798009199999,
+   "risk_pct": 1.0,
+   "warnings": [
+    "You already have 4 open trades (limit 2)."
+   ]
   }
  },
  "days": {
@@ -830,8 +882,9 @@
   },
   "2026-12-23": {
    "losses": 1,
-   "pnl_pct": -1.0,
-   "scans": 1
+   "pnl_pct": -0.7,
+   "scans": 2,
+   "setups": 1
   }
  },
  "online_sent": true,
